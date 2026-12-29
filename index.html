@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a0b11"><title>DecisionGuard · IRYS interactive demo</title>
+<link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg">
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="./"><img src="mark.svg" alt="">DecisionGuard</a><div class="links"><button id="about"><i data-i="info"></i>How it works</button><a class="github" aria-label="View pull request on GitHub" href="https://github.com/dl1683/irys-stateful-swarms/pull/64" target="_blank" rel="noopener"><i data-i="github"></i><span>View on GitHub</span></a></div></div></header>
+<main>
+<div class="intro"><div class="eyebrow"><i data-i="wave"></i> Interactive demo</div><h1>Can your AI trust its <em>memory?</em></h1><p>See what happens when an AI agent takes back an approval.</p></div>
+<div class="toolbar"><div id="scenarios" role="group" aria-label="Choose a scenario"></div><button id="reset"><i data-i="reset"></i>Reset</button></div>
+<div class="compare" id="boards" aria-live="polite" aria-atomic="true"></div>
+<section class="control"><div class="event"><div id="eventicon"></div><div><h2 id="eventtitle"></h2><p id="eventcopy"></p></div></div><button id="next"></button></section>
+<div class="under"><div id="steps" role="group" aria-label="Jump to a moment in the demo"></div><button id="inspect"><i data-i="code"></i>Inspect data</button></div>
+<div class="more"><button id="results"><i data-i="chart"></i>See the five-case Codex study</button><span>Built by <a href="https://github.com/rohanrawlo" target="_blank" rel="noopener">Rohan Rawlo</a></span></div>
+</main>
+<dialog id="modal" aria-labelledby="heading"><div class="dialoghead"><h2 id="heading"></h2><button id="close" aria-label="Close"><i data-i="x"></i></button></div><div id="content"></div></dialog>
+<script src="engine.js"></script><script src="app.js"></script>
+</body></html>
