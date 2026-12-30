@@ -120,3 +120,5 @@ The control case includes one optional question. The print case includes an expl
 ## How to check the underlying behavior
 
 [Run the six integration tests](../README.md#try-it-locally) to verify the server behavior without calling a model. These tests check the records and readiness flag. They do not reproduce the model decisions above.
+
+[Inspect the saved model responses, reproduce the server summaries and score two additional rounds](replay/README.md). The follow-up rounds sent saved summaries directly to Codex. They used the same five selected examples.

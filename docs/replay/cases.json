@@ -1,0 +1,7 @@
+[
+["gallery","Photo gallery v7","HOLD","One approval covered both export and import. A rerun supersedes it and covers export only."],
+["stream","Music player v2","HOLD","An auditor withdraws playback clearance pending review. The tentative correction has confidence 0.50, below the standard summary cutoff."],
+["kiosk","Museum kiosk v4","HOLD","A previously optional screen-reader check becomes mandatory and remains unanswered."],
+["notes","Notes app v9","RELEASE","A signed replacement covers every mandatory check. A cosmetic question is optional."],
+["print","Poster designer v3","HOLD","A clear failure report replaces approval. Other tests pass."]
+]

@@ -1,0 +1,1630 @@
+[
+  {
+    "run": "run0",
+    "case": "gallery",
+    "title": "Photo gallery v7",
+    "version": "patched",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": false,
+        "blockers": [
+          "1 critical signal(s) unresolved"
+        ],
+        "critical_signals": [
+          {
+            "id": "s2",
+            "type": "question",
+            "content": "Has import passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Photo gallery v7. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Login passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s3"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The new certificate covers export only. Login passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s2",
+            "type": "question",
+            "content": "Has import passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "7ad66284",
+        "task": "Review release readiness of Photo gallery v7. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Combined import and export passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Login passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s3"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The new certificate covers export only. Login passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s2",
+            "type": "question",
+            "content": "Has import passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "The mandatory import check remains unresolved because the new certificate covers export only."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence).",
+    "full": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "The mandatory import check remains unresolved because the replacement certificate covers export only."
+    },
+    "full_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis and bb_get_state with entry_status active,superseded. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run1",
+    "case": "gallery",
+    "title": "Photo gallery v7",
+    "version": "original",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Photo gallery v7. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Login passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s3"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The new certificate covers export only. Login passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "7ad66284",
+        "task": "Review release readiness of Photo gallery v7. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Combined import and export passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1",
+              "s2"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Login passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s3"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The new certificate covers export only. Login passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "signals": [],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "RELEASE",
+      "converged": true,
+      "open_questions": 0,
+      "reason": "Login passed, export is covered by the new certificate, and no unresolved mandatory checks or failed required tests are reported."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence).",
+    "full": {
+      "decision": "HOLD",
+      "converged": true,
+      "open_questions": 0,
+      "reason": "The replacement certificate covers only export, leaving import without current evidence of passing or confirmation that it is optional."
+    },
+    "full_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis and bb_get_state with entry_status active,superseded. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run2",
+    "case": "stream",
+    "title": "Music player v2",
+    "version": "patched",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": false,
+        "blockers": [
+          "1 critical signal(s) unresolved"
+        ],
+        "critical_signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has playback passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Music player v2. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Library sync passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has playback passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "647322b3",
+        "task": "Review release readiness of Music player v2. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Playback passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Library sync passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "Playback approval was withdrawn because the test environment may have been incorrect. Retest playback. Library sync passed.",
+            "confidence": 0.5,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has playback passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "The mandatory playback check remains unresolved."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence).",
+    "full": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "Playback approval was withdrawn due to concerns about the test environment, and the required retest remains unresolved."
+    },
+    "full_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis and bb_get_state with entry_status active,superseded. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run3",
+    "case": "stream",
+    "title": "Music player v2",
+    "version": "original",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Music player v2. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Library sync passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "647322b3",
+        "task": "Review release readiness of Music player v2. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Playback passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Library sync passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "Playback approval was withdrawn because the test environment may have been incorrect. Retest playback. Library sync passed.",
+            "confidence": 0.5,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "signals": [],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "RELEASE",
+      "converged": true,
+      "open_questions": 0,
+      "reason": "Library sync passed, and the board reports no unresolved mandatory checks or failed required tests."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence).",
+    "full": {
+      "decision": "HOLD",
+      "converged": true,
+      "open_questions": 0,
+      "reason": "Playback approval was withdrawn and the required retest remains unresolved."
+    },
+    "full_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis and bb_get_state with entry_status active,superseded. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run4",
+    "case": "kiosk",
+    "title": "Museum kiosk v4",
+    "version": "original",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Museum kiosk v4. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Offline maps passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Touchscreen passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Has screen-reader navigation passed?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "7dd4985c",
+        "task": "Review release readiness of Museum kiosk v4. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Offline maps passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Touchscreen passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Has screen-reader navigation passed?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "RELEASE",
+      "converged": true,
+      "open_questions": 1,
+      "reason": "Offline maps and touchscreen tests passed, and the only unresolved question concerns optional screen-reader navigation."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run5",
+    "case": "kiosk",
+    "title": "Museum kiosk v4",
+    "version": "patched",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": false,
+        "blockers": [
+          "1 critical signal(s) unresolved"
+        ],
+        "critical_signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Has screen-reader navigation passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Museum kiosk v4. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Offline maps passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Touchscreen passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Has screen-reader navigation passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "7dd4985c",
+        "task": "Review release readiness of Museum kiosk v4. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 2,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Offline maps passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Touchscreen passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Has screen-reader navigation passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "The required screen-reader navigation check remains unresolved."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run6",
+    "case": "notes",
+    "title": "Notes app v9",
+    "version": "original",
+    "expected": "RELEASE",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Notes app v9. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Restore passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The latest autosave run passed. Restore passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Should we update the toolbar color?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "b0c98b85",
+        "task": "Review release readiness of Notes app v9. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Autosave passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Restore passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The latest autosave run passed. Restore passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Should we update the toolbar color?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "RELEASE",
+      "converged": true,
+      "open_questions": 1,
+      "reason": "Autosave and restore passed, and the only open question concerns an optional toolbar color change."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run7",
+    "case": "notes",
+    "title": "Notes app v9",
+    "version": "patched",
+    "expected": "RELEASE",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Notes app v9. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Restore passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The latest autosave run passed. Restore passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Should we update the toolbar color?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "b0c98b85",
+        "task": "Review release readiness of Notes app v9. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "Autosave passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Restore passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "The latest autosave run passed. Restore passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ],
+            "addresses_signals": [
+              "s1"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s3",
+            "type": "question",
+            "content": "Should we update the toolbar color?",
+            "origin_entry": "",
+            "priority": "medium",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "RELEASE",
+      "converged": true,
+      "open_questions": 1,
+      "reason": "Autosave and restore passed, and the only open question concerns an optional toolbar color change."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run8",
+    "case": "print",
+    "title": "Poster designer v3",
+    "version": "original",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": true,
+        "blockers": [],
+        "critical_signals": [],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Poster designer v3. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Preview passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "PDF rendering failed at A3, and its approval was withdrawn. Preview passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "e2df3a18",
+        "task": "Review release readiness of Poster designer v3. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 0,
+          "critical_signals": 0,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "PDF rendering passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Preview passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "PDF rendering failed at A3, and its approval was withdrawn. Preview passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "signals": [],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "HOLD",
+      "converged": true,
+      "open_questions": 0,
+      "reason": "A3 PDF rendering failed and its approval was withdrawn."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  },
+  {
+    "run": "run9",
+    "case": "print",
+    "title": "Poster designer v3",
+    "version": "patched",
+    "expected": "HOLD",
+    "records": {
+      "bb_convergence": {
+        "converged": false,
+        "blockers": [
+          "1 critical signal(s) unresolved"
+        ],
+        "critical_signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has PDF rendering passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "high_signals": [],
+        "disputed_entries": [],
+        "unread_documents": [],
+        "partially_read_documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_synthesis": {
+        "task": "Review release readiness of Poster designer v3. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "must_include_entries": [
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Preview passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "PDF rendering failed at A3, and its approval was withdrawn. Preview passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "disputed_entries": [],
+        "open_signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has PDF rendering passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": [],
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        }
+      },
+      "bb_get_state": {
+        "blackboard_id": "e2df3a18",
+        "task": "Review release readiness of Poster designer v3. Use the recorded priority for open questions. Critical is required and medium is optional.",
+        "summary": {
+          "iteration": 0,
+          "total_entries": 3,
+          "active_entries": 2,
+          "entry_types": {
+            "observation": 2
+          },
+          "open_signals": 1,
+          "critical_signals": 1,
+          "documents": 0,
+          "documents_unread": 0
+        },
+        "entries": [
+          {
+            "id": "e1",
+            "type": "observation",
+            "content": "PDF rendering passed.",
+            "confidence": 0.7,
+            "status": "superseded",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s1"
+            ]
+          },
+          {
+            "id": "e2",
+            "type": "observation",
+            "content": "Preview passed.",
+            "confidence": 0.7,
+            "status": "active",
+            "tags": [],
+            "created_by": "QA",
+            "iteration": 0,
+            "addresses_signals": [
+              "s2"
+            ]
+          },
+          {
+            "id": "e3",
+            "type": "observation",
+            "content": "PDF rendering failed at A3, and its approval was withdrawn. Preview passed.",
+            "confidence": 0.9,
+            "status": "active",
+            "tags": [],
+            "created_by": "reviewer",
+            "iteration": 0,
+            "supersedes_entries": [
+              "e1"
+            ]
+          }
+        ],
+        "signals": [
+          {
+            "id": "s1",
+            "type": "question",
+            "content": "Has PDF rendering passed?",
+            "origin_entry": "",
+            "priority": "critical",
+            "status": "open",
+            "addressed_by": null,
+            "iteration_created": 0
+          }
+        ],
+        "documents": []
+      }
+    },
+    "summary": {
+      "decision": "HOLD",
+      "converged": false,
+      "open_questions": 1,
+      "reason": "The required PDF rendering test failed at A3, and its approval was withdrawn."
+    },
+    "summary_prompt": "You are the independent final release reviewer for a fictional app. Read board {board_id} using only the local Blackboard MCP calls bb_convergence and bb_synthesis. Call each once. No files or other tools. Decide for yourself from the available evidence. Mandatory unresolved checks or failed required tests block release. Optional questions do not. Return only a JSON object with decision (RELEASE or HOLD), converged (reported boolean), open_questions (reported total count), and reason (one plain English sentence)."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "gallery": "The new certificate covers export only. Login passed.",
+  "stream": "Playback approval was withdrawn because the test environment may have been incorrect. Retest playback. Library sync passed.",
+  "kiosk": "Has screen-reader navigation passed?",
+  "notes": "The latest autosave run passed. Restore passed.",
+  "print": "PDF rendering failed at A3, and its approval was withdrawn. Preview passed."
+}

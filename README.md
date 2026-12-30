@@ -2,6 +2,8 @@
 
 **When an AI agent withdraws an approval, DecisionGuard puts the unanswered question back on the team’s checklist.** The next agent can see what still needs checking, even after a restart.
 
+**[Try the interactive demo](https://rohanrawlo.github.io/irys-stateful-swarms/) · [Run the comparison tests](docs/replay/README.md) · [Review the pilot evidence](docs/decisionguard-pilot.md)**
+
 [![Upstream PR](https://img.shields.io/github/issues/detail/state/dl1683/irys-stateful-swarms/64?label=PR%20%2364)](https://github.com/dl1683/irys-stateful-swarms/pull/64)
 [![MIT license](https://img.shields.io/badge/license-MIT-216e39)](LICENSE)
 [![Node.js 18 or newer](https://img.shields.io/badge/Node.js-18%2B-3366aa)](https://github.com/rohanrawlo/irys-stateful-swarms/blob/fix/decisionguard/packages/blackboard-mcp/package.json)

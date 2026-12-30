@@ -1,0 +1,966 @@
+{
+  "original": [
+    {
+      "case": "Checkout/0",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 1,
+      "expected_open": 3,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "optional",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Checkout/0",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 2,
+      "expected_open": 3,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "optional",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Checkout/0",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 3,
+      "expected_open": 3,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    },
+    {
+      "case": "optional",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 0,
+      "ready": true,
+      "correct": false
+    }
+  ],
+  "patched": [
+    {
+      "case": "Checkout/0",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 1,
+      "expected_open": 3,
+      "actual_open": 3,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 1,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "optional",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 1,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 1,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Checkout/0",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 2,
+      "expected_open": 3,
+      "actual_open": 3,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 2,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "optional",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 2,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 2,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Checkout/0",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Checkout/1",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "File transfer/0",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/1",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/2",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "File transfer/3",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/0",
+      "trial": 3,
+      "expected_open": 3,
+      "actual_open": 3,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/1",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/2",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/3",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/4",
+      "trial": 3,
+      "expected_open": 2,
+      "actual_open": 2,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/5",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/6",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "Backup recovery/7",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "unrelated",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "escalate",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "optional",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "lower",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    },
+    {
+      "case": "retest",
+      "trial": 3,
+      "expected_open": 0,
+      "actual_open": 0,
+      "ready": true,
+      "correct": true
+    },
+    {
+      "case": "chain",
+      "trial": 3,
+      "expected_open": 1,
+      "actual_open": 1,
+      "ready": false,
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "gallery": ["Combined import and export passed.", "Login passed."],
+  "stream": ["Playback passed.", "Library sync passed."],
+  "kiosk": ["Offline maps passed.", "Touchscreen passed."],
+  "notes": ["Autosave passed.", "Restore passed."],
+  "print": ["PDF rendering passed.", "Preview passed."]
+}
