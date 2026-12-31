@@ -10,11 +10,19 @@
 
 **DecisionGuard by [Rohan Rawlo (@rohanrawlo)](https://github.com/rohanrawlo)** · [Review the changes](https://github.com/dl1683/irys-stateful-swarms/pull/64/files) · [Run the tests](#try-it-locally) · [Read the pilot results](docs/decisionguard-pilot.md) · [Original IRYS documentation](IRYS.md)
 
+## DecisionGuard in IRYS Blackboard MCP v1.0.0
+
+The [IRYS maintainer thanked Rohan Rawlo for designing DecisionGuard](https://github.com/dl1683/irys-stateful-swarms/pull/64#issuecomment-8247030997) and confirmed that the team built its core behavior into [Blackboard MCP v1.0.0](https://github.com/dl1683/irys-stateful-swarms/commit/de950842999a441bbc9b54559ebcaba5eb50df29). When someone withdraws or disputes evidence that a decision relied on, IRYS automatically reopens that decision.
+
+The team rebuilt the server and closed PR #64 without merging the original patch, which targeted the previous architecture.
+
+**What the demo shows.** The [two-minute video](https://youtu.be/buyaZzVpuW0), interactive demo and tests compare the pre-v1.0 server (`df49048`) with Rohan’s patch (`673bd0f`). They do not measure v1.0.0.
+
 ## One approval, two very different handoffs
 
 A tester tries a ₹100 checkout and marks it complete. A reviewer tries ₹10,000, sees it fail and withdraws the approval. A third agent opens the shared checklist.
 
-| What does the next agent see? | Original IRYS | With DecisionGuard |
+| What does the next agent see? | Pre-v1.0 IRYS | With DecisionGuard |
 |---|---|---|
 | Is the approval withdrawn? | Yes | Yes |
 | Is the checkout question open again? | No | **Yes** |
@@ -41,7 +49,7 @@ Expect **6 passing tests**. Run `npm test` for the full package suite. We verifi
 
 In five fictional release reviews, fresh Codex sessions read the standard Blackboard summaries. **Three decisions changed from release to hold.** All three involved a required check that was still unresolved.
 
-| Scenario | Original IRYS | With DecisionGuard |
+| Scenario | Pre-v1.0 IRYS | With DecisionGuard |
 |---|---|---|
 | A replacement certificate covered export but left import unchecked | Release | **Hold** |
 | A playback approval was withdrawn and the note fell below the summary cutoff | Release | **Hold** |
@@ -49,7 +57,7 @@ In five fictional release reviews, fresh Codex sessions read the standard Blackb
 | A valid replacement confirmed autosave | Release | Release |
 | A failed PDF test was visible in the summary | Hold | Hold |
 
-We defined the expected answers in advance. Original IRYS matched **2 of 5** and DecisionGuard matched **5 of 5**. This was one trial per version on deliberately selected cases. In two follow-ups with full history, both versions correctly recommended holding the release. The difference mattered when the next agent relied on a summary.
+We defined the expected answers in advance. Pre-v1.0 IRYS matched **2 of 5** and DecisionGuard matched **5 of 5**. This was one trial per version on deliberately selected cases. In two follow-ups with full history, both versions correctly recommended holding the release. The difference mattered when the next agent relied on a summary.
 
 ## How the fix works
 
@@ -65,6 +73,6 @@ DecisionGuard uses the existing `supersedes_entries` and `addresses_signals` lin
 
 ## Project and feedback
 
-[Rohan Rawlo](https://github.com/rohanrawlo) contributed DecisionGuard to [IRYS Stateful Swarms](https://github.com/dl1683/irys-stateful-swarms) through [pull request #64](https://github.com/dl1683/irys-stateful-swarms/pull/64). Use the branch above to test this version. Feedback and small, reproducible examples are welcome on the pull request.
+[Rohan Rawlo](https://github.com/rohanrawlo) proposed DecisionGuard for [IRYS Stateful Swarms](https://github.com/dl1683/irys-stateful-swarms) through [pull request #64](https://github.com/dl1683/irys-stateful-swarms/pull/64). Use the branch above to test the original contribution. Feedback and small, reproducible examples are welcome on the pull request.
 
 Released under the [MIT license](LICENSE).
